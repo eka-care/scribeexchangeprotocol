@@ -69,7 +69,7 @@ GET /v1/sessions/{id}/sources/{sid}/transcript
 | `source_id` | ULID | The audio source. |
 | `stt_model` | string | The speech-to-text model that produced it. |
 | `language_detected` | string \| null | BCP 47 tag of the main spoken language, when the model reports one. |
-| `duration_ms` | integer | Length of the audio transcribed. |
+| `duration_ms` | integer \| null | Length of the audio transcribed. `null` when the service does not know it. |
 | `text` | string | The whole recording as plain text, chunks joined in index order, skipped chunks omitted. |
 | `created_at` | timestamp | When the service joined it. |
 

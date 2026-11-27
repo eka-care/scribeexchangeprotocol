@@ -3392,7 +3392,9 @@ components:
           - 'null'
           pattern: ^[a-zA-Z]{2,3}(-[a-zA-Z0-9]{2,8})*$
         duration_ms:
-          type: integer
+          type:
+          - integer
+          - 'null'
           minimum: 0
         text:
           type: string
