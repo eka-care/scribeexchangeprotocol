@@ -2987,7 +2987,6 @@ components:
         metadata:
           type: object
           description: Client pass-through, max 4 KB.
-      additionalProperties: false
     SessionUpdateRequest:
       title: SessionUpdateRequest
       description: Body of PATCH /v1/sessions/{id}. metadata replaces the whole object; status may only become archived. Refused
@@ -3002,7 +3001,6 @@ components:
           type: string
           enum:
           - archived
-      additionalProperties: false
     Source:
       title: Source
       description: 'One thing put into a session: a recording (audio), a pasted note (text), a file, or a pointer to earlier
@@ -3328,7 +3326,6 @@ components:
             - session_id
           - required:
             - document_id
-      additionalProperties: false
     SourceEndResponse:
       title: SourceEndResponse
       description: Response to POST /v1/sessions/{id}/sources/{sid}/end on an audio source. If gaps is non-empty the source
@@ -3504,7 +3501,6 @@ components:
         output_json_schema:
           type: object
           description: Only with output_format json.
-      additionalProperties: false
     Document:
       title: Document
       description: Text saved in a session, in one format. revision rises on every save and guards concurrent writes.
@@ -3556,7 +3552,6 @@ components:
           type:
           - string
           - object
-      additionalProperties: false
     GenerateRequest:
       title: GenerateRequest
       description: Body of POST /v1/sessions/{id}/generate. The response is a stream of started, delta*, done | error events.
@@ -3577,7 +3572,6 @@ components:
             type: string
             pattern: ^[0-9A-HJKMNP-TV-Z]{26}$
           description: 'Sources to read. Default: every ready or success source in the session.'
-      additionalProperties: false
     Error:
       title: Error
       description: Body of every error response (HTTP 400 and above).

@@ -26,6 +26,5 @@
       },
       "description": "Sources to read. Default: every ready or success source in the session."
     }
-  },
-  "additionalProperties": false
+  }
 }

@@ -28,6 +28,5 @@
       "type": "object",
       "description": "Only with output_format json."
     }
-  },
-  "additionalProperties": false
+  }
 }
